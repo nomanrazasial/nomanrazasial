@@ -124,7 +124,7 @@
       "citationSource": "Google Scholar"
     }
   ],
-  "orcidUpdatedAt": "2026-12-15T02:19:03.987160+00:00",
+  "orcidUpdatedAt": "2026-12-16T02:29:24.130627+00:00",
   "metrics": {
     "provider": "OpenAlex",
     "url": "https://openalex.org/A5030531079",
@@ -164,13 +164,13 @@
         "cited_by_count": 71
       }
     ],
-    "updatedAt": "2026-12-15T02:19:03.987160+00:00"
+    "updatedAt": "2026-12-16T02:29:24.130627+00:00"
   },
   "scholar": {
     "metrics": {
       "provider": "Google Scholar",
       "url": "https://scholar.google.com/citations?user=5YPiUm0AAAAJ",
-      "updatedAt": "2026-12-15T02:19:03.987160+00:00",
+      "updatedAt": "2026-12-16T02:29:24.130627+00:00",
       "citations": 230,
       "hIndex": 7,
       "i10Index": 7
@@ -193,7 +193,7 @@
       "url": "https://www.easa.europa.eu/en/domains/environment/refueleu-aviation-digital-reporting-tool",
       "source": "EASA · ReFuelEU",
       "category": "EU policy",
-      "discoveredAt": "2026-12-15T02:19:03.987160+00:00",
+      "discoveredAt": "2026-12-16T02:29:24.130627+00:00",
       "kind": "Page change",
       "summary": "A content change was detected on this official page. Review the source for its scope and effective dates; this is not a confirmed legal amendment."
     },
@@ -202,9 +202,25 @@
       "url": "https://transport.ec.europa.eu/transport-modes/air/environment/refueleu-aviation_en",
       "source": "European Commission · ReFuelEU",
       "category": "EU policy",
-      "discoveredAt": "2026-12-10T23:13:16.660710+00:00",
+      "discoveredAt": "2026-12-16T02:29:24.130627+00:00",
       "kind": "Page change",
       "summary": "A content change was detected on this official page. Review the source for its scope and effective dates; this is not a confirmed legal amendment."
+    },
+    {
+      "title": "List of Union airports established pursuant to Articles 2.4 and 3.1 of ReFuelEU Aviation (2027 reporting period)",
+      "url": "https://transport.ec.europa.eu/document/download/5dce42ab-cc3c-4e79-b3b6-4897f503e379_en?filename=ReFuelEU_list_airports_2027_reporting.pdf",
+      "source": "European Commission · ReFuelEU",
+      "category": "EU policy",
+      "discoveredAt": "2026-12-16T02:29:24.130627+00:00",
+      "kind": "Source discovery"
+    },
+    {
+      "title": "List of accepted exemptions established pursuant to Article 5.3 of the ReFuelEU Aviation Regulation – November 2025 - October 2026",
+      "url": "https://transport.ec.europa.eu/document/download/2e64ab63-0691-4910-b7fc-12d25d236a0e_en?filename=List_of_accepted_exemptions_Nov2025-Oct2026.xlsx",
+      "source": "European Commission · ReFuelEU",
+      "category": "EU policy",
+      "discoveredAt": "2026-12-16T02:29:24.130627+00:00",
+      "kind": "Source discovery"
     },
     {
       "title": "PowerPoint - Training ReFuelEU Aviation Fuel Supplier Reporting Obligations (Regulation 20232405) – December 2026",
@@ -675,57 +691,57 @@
       "url": "https://www.easa.europa.eu/en/newsroom-and-events/news",
       "category": "EU policy",
       "kind": "discovery",
-      "lastAttempt": "2026-12-15T02:19:03.987160+00:00",
-      "hash": "3aba683035d90cf81d8b7ac87bcc23215dbf71fa18fceb3db55c7551d459982d",
+      "lastAttempt": "2026-12-16T02:29:24.130627+00:00",
+      "hash": "7efeb3beb38e8bbf6684ae5a80c57f744b3fe1b148be17b78717be97aad2db00",
       "status": "Checked",
-      "lastSuccess": "2026-12-15T02:19:03.987160+00:00"
+      "lastSuccess": "2026-12-16T02:29:24.130627+00:00"
     },
     {
       "name": "EASA · ReFuelEU",
       "url": "https://www.easa.europa.eu/en/domains/environment/refueleu-aviation-digital-reporting-tool",
       "category": "EU policy",
       "kind": "monitor",
-      "lastAttempt": "2026-12-15T02:19:03.987160+00:00",
-      "hash": "3a0abb181db2a93c32236bbb6f92dcca470a1dad978fc93e1d44edf596fb0862",
+      "lastAttempt": "2026-12-16T02:29:24.130627+00:00",
+      "hash": "96ac8da195d9860543a765c3c7bd1e96f4a1f41fca6e44baaac51cf43181b31f",
       "status": "Checked",
-      "lastSuccess": "2026-12-15T02:19:03.987160+00:00"
+      "lastSuccess": "2026-12-16T02:29:24.130627+00:00"
     },
     {
       "name": "European Commission · ReFuelEU",
       "url": "https://transport.ec.europa.eu/transport-modes/air/environment/refueleu-aviation_en",
       "category": "EU policy",
       "kind": "monitor",
-      "lastAttempt": "2026-12-15T02:19:03.987160+00:00",
-      "status": "Update unavailable — retained saved items",
-      "lastSuccess": "2026-12-13T21:59:10.322951+00:00",
-      "hash": "b1da8863aa759055efa01d3d53a4e854e2dba6ba45a5b5face6112d7979bee7c"
+      "lastAttempt": "2026-12-16T02:29:24.130627+00:00",
+      "hash": "eb8ef98c30dfdd08cf572bd7557b2146ee7c1d279f590f7c55cd54e391e3168c",
+      "status": "Checked",
+      "lastSuccess": "2026-12-16T02:29:24.130627+00:00"
     },
     {
       "name": "European Commission · RED",
       "url": "https://energy.ec.europa.eu/topics/renewable-energy/renewable-energy-directive-targets-and-rules/renewable-energy-directive_en",
       "category": "EU policy",
       "kind": "monitor",
-      "lastAttempt": "2026-12-15T02:19:03.987160+00:00",
+      "lastAttempt": "2026-12-16T02:29:24.130627+00:00",
       "hash": "1a81b0159eaa61761ceba4ef3a458397894af6b1add9292add4a898d06bb37a3",
       "status": "Checked",
-      "lastSuccess": "2026-12-15T02:19:03.987160+00:00"
+      "lastSuccess": "2026-12-16T02:29:24.130627+00:00"
     },
     {
       "name": "ICAO · CORSIA",
       "url": "https://www.icao.int/environmental-protection/CORSIA/Pages/default.aspx",
       "category": "Global SAF",
       "kind": "monitor",
-      "lastAttempt": "2026-12-15T02:19:03.987160+00:00",
+      "lastAttempt": "2026-12-16T02:29:24.130627+00:00",
       "hash": "2bfb98762ce7ce4aea45b0625b79570d6524f3ae41342afee403a4a925213684",
       "status": "Checked",
-      "lastSuccess": "2026-12-15T02:19:03.987160+00:00"
+      "lastSuccess": "2026-12-16T02:29:24.130627+00:00"
     },
     {
       "name": "IEA",
       "url": "https://www.iea.org/news",
       "category": "Global SAF",
       "kind": "discovery",
-      "lastAttempt": "2026-12-15T02:19:03.987160+00:00",
+      "lastAttempt": "2026-12-16T02:29:24.130627+00:00",
       "status": "Update unavailable — retained saved items",
       "lastSuccess": "2026-09-16T12:07:03.983959+00:00",
       "hash": "a31b77ff66286ae456e1a6e62f373d3413d971e89ddbb6bcdebc151f4a8fab4f"
@@ -735,7 +751,7 @@
       "url": "https://www.irena.org/News",
       "category": "Global SAF",
       "kind": "discovery",
-      "lastAttempt": "2026-12-15T02:19:03.987160+00:00",
+      "lastAttempt": "2026-12-16T02:29:24.130627+00:00",
       "status": "Update unavailable — retained saved items",
       "lastSuccess": "2026-10-02T06:43:39.713877+00:00",
       "hash": "54068c61cf49f3cc9fc63d67fbf4ebd352e0a769d2f09511823d33032ea35f28"
@@ -745,19 +761,19 @@
       "url": "https://www.nlr.gov/news",
       "category": "Global SAF",
       "kind": "discovery",
-      "lastAttempt": "2026-12-15T02:19:03.987160+00:00",
-      "hash": "4233cdde6d90a375af9eb92a85f3fcf1464cf5d2a10f11f190eb934df5b31313",
+      "lastAttempt": "2026-12-16T02:29:24.130627+00:00",
+      "hash": "953a67cd96ea60634c624e985069571e64ce4f7047e4dc7aa6b41375b530b727",
       "status": "Checked",
-      "lastSuccess": "2026-12-15T02:19:03.987160+00:00"
+      "lastSuccess": "2026-12-16T02:29:24.130627+00:00"
     },
     {
       "name": "The Guardian",
       "url": "https://www.theguardian.com/environment/rss",
       "category": "Global SAF",
       "kind": "rss",
-      "lastAttempt": "2026-12-15T02:19:03.987160+00:00",
+      "lastAttempt": "2026-12-16T02:29:24.130627+00:00",
       "status": "Checked",
-      "lastSuccess": "2026-12-15T02:19:03.987160+00:00"
+      "lastSuccess": "2026-12-16T02:29:24.130627+00:00"
     }
   ],
   "orcidPublications": [
@@ -834,7 +850,7 @@
       "source": "ORCID"
     }
   ],
-  "lastAttempt": "2026-12-15T02:19:03.987160+00:00",
+  "lastAttempt": "2026-12-16T02:29:24.130627+00:00",
   "openalexPublications": [
     {
       "title": "Techno-economic analysis and life cycle assessment of green hydrogen production: A case study of Sur Industrial City in Oman",
@@ -958,7 +974,7 @@
       "citationSource": "OpenAlex"
     }
   ],
-  "newsUpdatedAt": "2026-12-15T02:19:03.987160+00:00",
+  "newsUpdatedAt": "2026-12-16T02:29:24.130627+00:00",
   "scholarPublications": [
     {
       "title": "Performance enhancement of hydrogen liquefaction process via absorption refrigeration and organic Rankine cycle-assisted liquid air energy system",
@@ -1043,8 +1059,8 @@
     {
       "title": "AI-driven surrogate modeling and design optimization of the nitrogen single-expander LNG process for energy efficiency improvement",
       "year": "2026",
-      "journal": "International Journal of Thermofluids, 101618, 2026",
-      "authors": "NR Sial and H Al-Abri and A Ahmad and MA Qyyum and A Al-Muhtaseb",
+      "journal": "International Journal of Thermofluids 33, 101618, 2026",
+      "authors": "NR Sial and H Al-Abri and A Ahmad and MA Qyyum and AH Al-Muhtaseb",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5YPiUm0AAAAJ&pagesize=100&citation_for_view=5YPiUm0AAAAJ:YsMSGLbcyi4C",
       "source": "Google Scholar",
       "citations": 1,
