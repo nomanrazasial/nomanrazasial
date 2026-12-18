@@ -124,11 +124,11 @@
       "citationSource": "Google Scholar"
     }
   ],
-  "orcidUpdatedAt": "2026-12-17T13:32:36.136722+00:00",
+  "orcidUpdatedAt": "2026-12-18T13:05:41.531280+00:00",
   "metrics": {
     "provider": "OpenAlex",
     "url": "https://openalex.org/A5030531079",
-    "citations": 218,
+    "citations": 219,
     "hIndex": 7,
     "i10Index": 6,
     "worksCount": 11,
@@ -161,16 +161,16 @@
         "year": 2026,
         "works_count": 1,
         "oa_works_count": 1,
-        "cited_by_count": 71
+        "cited_by_count": 72
       }
     ],
-    "updatedAt": "2026-12-17T13:32:36.136722+00:00"
+    "updatedAt": "2026-12-18T13:05:41.531280+00:00"
   },
   "scholar": {
     "metrics": {
       "provider": "Google Scholar",
       "url": "https://scholar.google.com/citations?user=5YPiUm0AAAAJ",
-      "updatedAt": "2026-12-17T13:32:36.136722+00:00",
+      "updatedAt": "2026-12-18T13:05:41.531280+00:00",
       "citations": 230,
       "hIndex": 7,
       "i10Index": 7
@@ -188,6 +188,14 @@
     "status": "not_connected"
   },
   "news": [
+    {
+      "title": "EASA publishes report analysing book and claim approaches for sustainable aviation fuel in the EU",
+      "url": "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-publishes-report-analysing-book-and-claim-approaches-sustainable-aviation-fuel-eu",
+      "source": "EASA",
+      "category": "EU policy",
+      "discoveredAt": "2026-12-18T13:05:41.531280+00:00",
+      "kind": "Source discovery"
+    },
     {
       "title": "EASA · ReFuelEU — source page updated",
       "url": "https://www.easa.europa.eu/en/domains/environment/refueleu-aviation-digital-reporting-tool",
@@ -691,57 +699,57 @@
       "url": "https://www.easa.europa.eu/en/newsroom-and-events/news",
       "category": "EU policy",
       "kind": "discovery",
-      "lastAttempt": "2026-12-17T13:32:36.136722+00:00",
-      "hash": "50517f17b10590ec48b081cffe439cead92b04aa75e96398a6f6ee2acc825af3",
+      "lastAttempt": "2026-12-18T13:05:41.531280+00:00",
+      "hash": "4f83e133cd59e9776135c5f416d69ddc3c71090a4545fc3ce514ba4eaa7de451",
       "status": "Checked",
-      "lastSuccess": "2026-12-17T13:32:36.136722+00:00"
+      "lastSuccess": "2026-12-18T13:05:41.531280+00:00"
     },
     {
       "name": "EASA · ReFuelEU",
       "url": "https://www.easa.europa.eu/en/domains/environment/refueleu-aviation-digital-reporting-tool",
       "category": "EU policy",
       "kind": "monitor",
-      "lastAttempt": "2026-12-17T13:32:36.136722+00:00",
-      "status": "Update unavailable — retained saved items",
-      "lastSuccess": "2026-12-16T17:26:04.400309+00:00",
-      "hash": "a50609e995e0e3c76fd75c0ec70392883114e4d9058e9dfeb6c8fdd4a7cc7196"
+      "lastAttempt": "2026-12-18T13:05:41.531280+00:00",
+      "hash": "a50609e995e0e3c76fd75c0ec70392883114e4d9058e9dfeb6c8fdd4a7cc7196",
+      "status": "Checked",
+      "lastSuccess": "2026-12-18T13:05:41.531280+00:00"
     },
     {
       "name": "European Commission · ReFuelEU",
       "url": "https://transport.ec.europa.eu/transport-modes/air/environment/refueleu-aviation_en",
       "category": "EU policy",
       "kind": "monitor",
-      "lastAttempt": "2026-12-17T13:32:36.136722+00:00",
+      "lastAttempt": "2026-12-18T13:05:41.531280+00:00",
       "hash": "eb8ef98c30dfdd08cf572bd7557b2146ee7c1d279f590f7c55cd54e391e3168c",
       "status": "Checked",
-      "lastSuccess": "2026-12-17T13:32:36.136722+00:00"
+      "lastSuccess": "2026-12-18T13:05:41.531280+00:00"
     },
     {
       "name": "European Commission · RED",
       "url": "https://energy.ec.europa.eu/topics/renewable-energy/renewable-energy-directive-targets-and-rules/renewable-energy-directive_en",
       "category": "EU policy",
       "kind": "monitor",
-      "lastAttempt": "2026-12-17T13:32:36.136722+00:00",
+      "lastAttempt": "2026-12-18T13:05:41.531280+00:00",
       "hash": "1a81b0159eaa61761ceba4ef3a458397894af6b1add9292add4a898d06bb37a3",
       "status": "Checked",
-      "lastSuccess": "2026-12-17T13:32:36.136722+00:00"
+      "lastSuccess": "2026-12-18T13:05:41.531280+00:00"
     },
     {
       "name": "ICAO · CORSIA",
       "url": "https://www.icao.int/environmental-protection/CORSIA/Pages/default.aspx",
       "category": "Global SAF",
       "kind": "monitor",
-      "lastAttempt": "2026-12-17T13:32:36.136722+00:00",
+      "lastAttempt": "2026-12-18T13:05:41.531280+00:00",
       "hash": "2bfb98762ce7ce4aea45b0625b79570d6524f3ae41342afee403a4a925213684",
       "status": "Checked",
-      "lastSuccess": "2026-12-17T13:32:36.136722+00:00"
+      "lastSuccess": "2026-12-18T13:05:41.531280+00:00"
     },
     {
       "name": "IEA",
       "url": "https://www.iea.org/news",
       "category": "Global SAF",
       "kind": "discovery",
-      "lastAttempt": "2026-12-17T13:32:36.136722+00:00",
+      "lastAttempt": "2026-12-18T13:05:41.531280+00:00",
       "status": "Update unavailable — retained saved items",
       "lastSuccess": "2026-09-16T12:07:03.983959+00:00",
       "hash": "a31b77ff66286ae456e1a6e62f373d3413d971e89ddbb6bcdebc151f4a8fab4f"
@@ -751,7 +759,7 @@
       "url": "https://www.irena.org/News",
       "category": "Global SAF",
       "kind": "discovery",
-      "lastAttempt": "2026-12-17T13:32:36.136722+00:00",
+      "lastAttempt": "2026-12-18T13:05:41.531280+00:00",
       "status": "Update unavailable — retained saved items",
       "lastSuccess": "2026-10-02T06:43:39.713877+00:00",
       "hash": "54068c61cf49f3cc9fc63d67fbf4ebd352e0a769d2f09511823d33032ea35f28"
@@ -761,19 +769,19 @@
       "url": "https://www.nlr.gov/news",
       "category": "Global SAF",
       "kind": "discovery",
-      "lastAttempt": "2026-12-17T13:32:36.136722+00:00",
+      "lastAttempt": "2026-12-18T13:05:41.531280+00:00",
       "hash": "8279a0efe547084fb7afbf4cfd8f7e01cd4f2ca092b413ad7c8c557cecac6c9e",
       "status": "Checked",
-      "lastSuccess": "2026-12-17T13:32:36.136722+00:00"
+      "lastSuccess": "2026-12-18T13:05:41.531280+00:00"
     },
     {
       "name": "The Guardian",
       "url": "https://www.theguardian.com/environment/rss",
       "category": "Global SAF",
       "kind": "rss",
-      "lastAttempt": "2026-12-17T13:32:36.136722+00:00",
+      "lastAttempt": "2026-12-18T13:05:41.531280+00:00",
       "status": "Checked",
-      "lastSuccess": "2026-12-17T13:32:36.136722+00:00"
+      "lastSuccess": "2026-12-18T13:05:41.531280+00:00"
     }
   ],
   "orcidPublications": [
@@ -850,7 +858,7 @@
       "source": "ORCID"
     }
   ],
-  "lastAttempt": "2026-12-17T13:32:36.136722+00:00",
+  "lastAttempt": "2026-12-18T13:05:41.531280+00:00",
   "openalexPublications": [
     {
       "title": "Techno-economic analysis and life cycle assessment of green hydrogen production: A case study of Sur Industrial City in Oman",
@@ -860,7 +868,7 @@
       "url": "https://doi.org/10.1016/j.scs.2025.106405",
       "source": "OpenAlex",
       "authors": "Noman Raza Sial and Malik Sajawal Akhtar and Muhammad Remanul Islam and Muhammad Abdul Qyyum and Rashid S. Al Abri and Ahmed Al-Hatrooshi and Ala'a Hamed Al-Muhtaseb",
-      "citations": 24,
+      "citations": 25,
       "citationSource": "OpenAlex"
     },
     {
@@ -875,17 +883,6 @@
       "citationSource": "OpenAlex"
     },
     {
-      "title": "Methanol production and purification via membrane-based technology: Recent advancements, challenges and the way forward",
-      "year": "2023",
-      "journal": "Chemosphere",
-      "doi": "10.1016/j.chemosphere.2023.139007",
-      "url": "https://doi.org/10.1016/j.chemosphere.2023.139007",
-      "source": "OpenAlex",
-      "authors": "Kinza Qadeer and Amer Al‐Hinai and Lai Fatt Chuah and Noman Raza Sial and Ala'a Hamed Al-Muhtaseb and Rashid S. Al Abri and Muhammad Abdul Qyyum and Moonyong Lee",
-      "citations": 44,
-      "citationSource": "OpenAlex"
-    },
-    {
       "title": "Techno-economic assessment of green hydrogen production in unexploited landlocked northern-western region of Oman to realize national sustainable strategy",
       "year": "2024",
       "journal": "International Journal of Hydrogen Energy",
@@ -894,6 +891,17 @@
       "source": "OpenAlex",
       "authors": "Noman Raza Sial and Hilal Al-Abri and Muhammad Abdul Qyyum and Rashid S. Al Abri and Ala'a Hamed Al-Muhtaseb",
       "citations": 34,
+      "citationSource": "OpenAlex"
+    },
+    {
+      "title": "Methanol production and purification via membrane-based technology: Recent advancements, challenges and the way forward",
+      "year": "2023",
+      "journal": "Chemosphere",
+      "doi": "10.1016/j.chemosphere.2023.139007",
+      "url": "https://doi.org/10.1016/j.chemosphere.2023.139007",
+      "source": "OpenAlex",
+      "authors": "Kinza Qadeer and Amer Al‐Hinai and Lai Fatt Chuah and Noman Raza Sial and Ala'a Hamed Al-Muhtaseb and Rashid S. Al Abri and Muhammad Abdul Qyyum and Moonyong Lee",
+      "citations": 44,
       "citationSource": "OpenAlex"
     },
     {
@@ -974,7 +982,7 @@
       "citationSource": "OpenAlex"
     }
   ],
-  "newsUpdatedAt": "2026-12-17T13:32:36.136722+00:00",
+  "newsUpdatedAt": "2026-12-18T13:05:41.531280+00:00",
   "scholarPublications": [
     {
       "title": "Performance enhancement of hydrogen liquefaction process via absorption refrigeration and organic Rankine cycle-assisted liquid air energy system",
