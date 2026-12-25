@@ -54,7 +54,7 @@
       "url": "https://doi.org/10.1016/j.scs.2025.106405",
       "source": "ORCID + OpenAlex + Google Scholar",
       "authors": "Noman Raza Sial and Malik Sajawal Akhtar and Muhammad Remanul Islam and Muhammad Abdul Qyyum and Rashid S. Al Abri and Ahmed Al-Hatrooshi and Ala'a Hamed Al-Muhtaseb",
-      "citations": 21,
+      "citations": 22,
       "citationSource": "Google Scholar"
     },
     {
@@ -124,7 +124,7 @@
       "citationSource": "Google Scholar"
     }
   ],
-  "orcidUpdatedAt": "2026-12-24T14:09:33.430650+00:00",
+  "orcidUpdatedAt": "2026-12-25T14:06:43.961403+00:00",
   "metrics": {
     "provider": "OpenAlex",
     "url": "https://openalex.org/A5030531079",
@@ -164,20 +164,20 @@
         "cited_by_count": 75
       }
     ],
-    "updatedAt": "2026-12-24T14:09:33.430650+00:00"
+    "updatedAt": "2026-12-25T14:06:43.961403+00:00"
   },
   "scholar": {
     "metrics": {
       "provider": "Google Scholar",
       "url": "https://scholar.google.com/citations?user=5YPiUm0AAAAJ",
-      "updatedAt": "2026-12-24T14:09:33.430650+00:00",
-      "citations": 232,
+      "updatedAt": "2026-12-25T14:06:43.961403+00:00",
+      "citations": 233,
       "hIndex": 7,
       "i10Index": 7
     },
     "recent": {
       "label": "since 2021",
-      "citations": 232,
+      "citations": 233,
       "hIndex": 7,
       "i10Index": 7
     },
@@ -699,57 +699,57 @@
       "url": "https://www.easa.europa.eu/en/newsroom-and-events/news",
       "category": "EU policy",
       "kind": "discovery",
-      "lastAttempt": "2026-12-24T14:09:33.430650+00:00",
+      "lastAttempt": "2026-12-25T14:06:43.961403+00:00",
       "hash": "a71d40b426f17dee9ab68968d48b970eaa80c029ac79a3fe4b63116eb06b8a9f",
       "status": "Checked",
-      "lastSuccess": "2026-12-24T14:09:33.430650+00:00"
+      "lastSuccess": "2026-12-25T14:06:43.961403+00:00"
     },
     {
       "name": "EASA · ReFuelEU",
       "url": "https://www.easa.europa.eu/en/domains/environment/refueleu-aviation-digital-reporting-tool",
       "category": "EU policy",
       "kind": "monitor",
-      "lastAttempt": "2026-12-24T14:09:33.430650+00:00",
+      "lastAttempt": "2026-12-25T14:06:43.961403+00:00",
       "hash": "a50609e995e0e3c76fd75c0ec70392883114e4d9058e9dfeb6c8fdd4a7cc7196",
       "status": "Checked",
-      "lastSuccess": "2026-12-24T14:09:33.430650+00:00"
+      "lastSuccess": "2026-12-25T14:06:43.961403+00:00"
     },
     {
       "name": "European Commission · ReFuelEU",
       "url": "https://transport.ec.europa.eu/transport-modes/air/environment/refueleu-aviation_en",
       "category": "EU policy",
       "kind": "monitor",
-      "lastAttempt": "2026-12-24T14:09:33.430650+00:00",
+      "lastAttempt": "2026-12-25T14:06:43.961403+00:00",
       "hash": "eb8ef98c30dfdd08cf572bd7557b2146ee7c1d279f590f7c55cd54e391e3168c",
       "status": "Checked",
-      "lastSuccess": "2026-12-24T14:09:33.430650+00:00"
+      "lastSuccess": "2026-12-25T14:06:43.961403+00:00"
     },
     {
       "name": "European Commission · RED",
       "url": "https://energy.ec.europa.eu/topics/renewable-energy/renewable-energy-directive-targets-and-rules/renewable-energy-directive_en",
       "category": "EU policy",
       "kind": "monitor",
-      "lastAttempt": "2026-12-24T14:09:33.430650+00:00",
+      "lastAttempt": "2026-12-25T14:06:43.961403+00:00",
       "hash": "1a81b0159eaa61761ceba4ef3a458397894af6b1add9292add4a898d06bb37a3",
       "status": "Checked",
-      "lastSuccess": "2026-12-24T14:09:33.430650+00:00"
+      "lastSuccess": "2026-12-25T14:06:43.961403+00:00"
     },
     {
       "name": "ICAO · CORSIA",
       "url": "https://www.icao.int/environmental-protection/CORSIA/Pages/default.aspx",
       "category": "Global SAF",
       "kind": "monitor",
-      "lastAttempt": "2026-12-24T14:09:33.430650+00:00",
+      "lastAttempt": "2026-12-25T14:06:43.961403+00:00",
       "hash": "2bfb98762ce7ce4aea45b0625b79570d6524f3ae41342afee403a4a925213684",
       "status": "Checked",
-      "lastSuccess": "2026-12-24T14:09:33.430650+00:00"
+      "lastSuccess": "2026-12-25T14:06:43.961403+00:00"
     },
     {
       "name": "IEA",
       "url": "https://www.iea.org/news",
       "category": "Global SAF",
       "kind": "discovery",
-      "lastAttempt": "2026-12-24T14:09:33.430650+00:00",
+      "lastAttempt": "2026-12-25T14:06:43.961403+00:00",
       "status": "Update unavailable — retained saved items",
       "lastSuccess": "2026-09-16T12:07:03.983959+00:00",
       "hash": "a31b77ff66286ae456e1a6e62f373d3413d971e89ddbb6bcdebc151f4a8fab4f"
@@ -759,7 +759,7 @@
       "url": "https://www.irena.org/News",
       "category": "Global SAF",
       "kind": "discovery",
-      "lastAttempt": "2026-12-24T14:09:33.430650+00:00",
+      "lastAttempt": "2026-12-25T14:06:43.961403+00:00",
       "status": "Update unavailable — retained saved items",
       "lastSuccess": "2026-10-02T06:43:39.713877+00:00",
       "hash": "54068c61cf49f3cc9fc63d67fbf4ebd352e0a769d2f09511823d33032ea35f28"
@@ -769,19 +769,19 @@
       "url": "https://www.nlr.gov/news",
       "category": "Global SAF",
       "kind": "discovery",
-      "lastAttempt": "2026-12-24T14:09:33.430650+00:00",
+      "lastAttempt": "2026-12-25T14:06:43.961403+00:00",
       "hash": "fe89a83a079c3c91bee71aab38b5d9d36a844668395bfe6062b9755fb068f26b",
       "status": "Checked",
-      "lastSuccess": "2026-12-24T14:09:33.430650+00:00"
+      "lastSuccess": "2026-12-25T14:06:43.961403+00:00"
     },
     {
       "name": "The Guardian",
       "url": "https://www.theguardian.com/environment/rss",
       "category": "Global SAF",
       "kind": "rss",
-      "lastAttempt": "2026-12-24T14:09:33.430650+00:00",
+      "lastAttempt": "2026-12-25T14:06:43.961403+00:00",
       "status": "Checked",
-      "lastSuccess": "2026-12-24T14:09:33.430650+00:00"
+      "lastSuccess": "2026-12-25T14:06:43.961403+00:00"
     }
   ],
   "orcidPublications": [
@@ -858,7 +858,7 @@
       "source": "ORCID"
     }
   ],
-  "lastAttempt": "2026-12-24T14:09:33.430650+00:00",
+  "lastAttempt": "2026-12-25T14:06:43.961403+00:00",
   "openalexPublications": [
     {
       "title": "Techno-economic analysis and life cycle assessment of green hydrogen production: A case study of Sur Industrial City in Oman",
@@ -982,7 +982,7 @@
       "citationSource": "OpenAlex"
     }
   ],
-  "newsUpdatedAt": "2026-12-24T14:09:33.430650+00:00",
+  "newsUpdatedAt": "2026-12-25T14:06:43.961403+00:00",
   "scholarPublications": [
     {
       "title": "Performance enhancement of hydrogen liquefaction process via absorption refrigeration and organic Rankine cycle-assisted liquid air energy system",
@@ -1015,6 +1015,16 @@
       "citationSource": "Google Scholar"
     },
     {
+      "title": "Techno-economic analysis and life cycle assessment of green hydrogen production: A case study of Sur Industrial City in Oman",
+      "year": "2025",
+      "journal": "Sustainable Cities and Society 127, 106405, 2025",
+      "authors": "NR Sial and MS Akhtar and M Islam and MA Qyyum and R Al-Abri and A Al-Hatrooshi and ...",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5YPiUm0AAAAJ&pagesize=100&citation_for_view=5YPiUm0AAAAJ:eQOLeE2rZwMC",
+      "source": "Google Scholar",
+      "citations": 22,
+      "citationSource": "Google Scholar"
+    },
+    {
       "title": "CO2 precooled dual phase expander refrigeration cycles for offshore and small-scale LNG production: Energy, exergy, and economic evaluation",
       "year": "2023",
       "journal": "Energy 262, 125378, 2023",
@@ -1022,16 +1032,6 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5YPiUm0AAAAJ&pagesize=100&citation_for_view=5YPiUm0AAAAJ:d1gkVwhDpl0C",
       "source": "Google Scholar",
       "citations": 22,
-      "citationSource": "Google Scholar"
-    },
-    {
-      "title": "Techno-economic analysis and life cycle assessment of green hydrogen production: A case study of Sur Industrial City in Oman",
-      "year": "2025",
-      "journal": "Sustainable Cities and Society 127, 106405, 2025",
-      "authors": "NR Sial and MS Akhtar and M Islam and MA Qyyum and R Al-Abri and A Al-Hatrooshi and ...",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5YPiUm0AAAAJ&pagesize=100&citation_for_view=5YPiUm0AAAAJ:eQOLeE2rZwMC",
-      "source": "Google Scholar",
-      "citations": 21,
       "citationSource": "Google Scholar"
     },
     {
